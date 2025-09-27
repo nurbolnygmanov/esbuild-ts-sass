@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../src/about.ts"],
+  "sourcesContent": ["import { renderHeader } from \"./header/header\";\nimport \"./style.css\";\n\nrenderHeader();\n"],
+  "mappings": "wCAGAA,EAAa",
+  "names": ["renderHeader"]
+}

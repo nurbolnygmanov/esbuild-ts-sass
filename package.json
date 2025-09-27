@@ -1,0 +1,21 @@
+{
+  "name": "contact-app",
+  "version": "1.0.0",
+  "main": "script.js",
+  "scripts": {
+    "build": "node ./scripts/build.mjs",
+    "watch": "node ./scripts/build.mjs --watch",
+    "start": "node ./scripts/start.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "esbuild": "0.25.10"
+  },
+  "dependencies": {
+    "esbuild-sass-plugin": "^3.3.1",
+    "underscore": "^1.13.7"
+  }
+}

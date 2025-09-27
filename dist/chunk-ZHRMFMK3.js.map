@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../src/header/header.html", "../src/header/header.ts"],
+  "sourcesContent": ["<img class=\"app-logo\" alt=\"Logo\" />\n<h1 class=\"app-name\">No HMR just rebuild</h1>\n<img class=\"add-icon\" alt=\"Add Contact\" />\n", "import template from \"./header.html\";\nimport logo from \"../../logo.png\";\nimport addIcon from \"../../add.png\";\nimport \"./header.scss\";\n\nexport function renderHeader(): void {\n  const header = document.createElement(\"div\");\n  header.className = \"header\";\n\n  header.innerHTML = template;\n  header.querySelector(\".app-logo\")?.setAttribute(\"src\", logo);\n  header.querySelector(\".add-icon\")?.setAttribute(\"src\", addIcon);\n\n  document.body.appendChild(header);\n}\n"],
+  "mappings": "AAAA,IAAAA,EAAA;AAAA;AAAA;E,uDCKO,SAASC,GAAqB,CACnC,IAAMC,EAAS,SAAS,cAAc,KAAK,EAC3CA,EAAO,UAAY,SAEnBA,EAAO,UAAYC,EACnBD,EAAO,cAAc,WAAW,GAAG,aAAa,MAAOE,CAAI,EAC3DF,EAAO,cAAc,WAAW,GAAG,aAAa,MAAOG,CAAO,EAE9D,SAAS,KAAK,YAAYH,CAAM,CAClC",
+  "names": ["header_default", "renderHeader", "header", "header_default", "logo_default", "add_default"]
+}

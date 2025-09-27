@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../src/header.scss", "../src/contact-list.scss", "../src/style.css"],
+  "sourcesContent": [".header {\n  padding: 1em;\n  display: flex;\n  align-items: center;\n  border-bottom: 1px solid #ccc;\n\n  .app-name {\n    margin-left: 1em;\n  }\n\n  .add-icon {\n    margin-left: auto;\n  }\n}\n", ".contact-list {\n  padding: 1em;\n\n  .contact {\n    background-color: #eee;\n    border-radius: 0.5em;\n    padding: 1em;\n    margin-bottom: 1em;\n  }\n}\n", "@import url(\"https://fonts.googleapis.com/css2?family=Roboto&display=swap\");\n\nbody {\n  font-family: \"Roboto\", sans-serif;\n  margin: 0;\n}\n"],
+  "mappings": "sEAAA,CAAA,OAAA,QACE,IACA,QAAA,KACA,YAAA,OACA,cAAA,IAAA,MAAA,KAEA,CANF,OAME,CAAA,SACE,YAAA,IAGF,CAVF,OAUE,CAAA,SACE,YAAA,KCXJ,CAAA,aAAA,QACE,IAEA,CAHF,aAGE,CAAA,QACE,iBAAA,KAJJ,cAKI,KALJ,QAMI,IACA,cAAA,ICLJ,KACE,YAAa,MAAQ,CAAE,WAHzB,OAIU,CACV",
+  "names": []
+}
