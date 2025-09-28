@@ -1,18 +1,22 @@
 {
   "name": "contact-app",
   "version": "1.0.0",
+  "type": "module",
   "main": "script.js",
   "scripts": {
-    "build": "node ./scripts/build.mjs",
-    "watch": "node ./scripts/build.mjs --watch",
-    "start": "node ./scripts/start.mjs"
+    "build": "tsx ./scripts/build.ts",
+    "watch": "tsx ./scripts/build.ts --watch",
+    "start": "tsx ./scripts/start.ts"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "description": "",
   "devDependencies": {
-    "esbuild": "0.25.10"
+    "@types/node": "^24.5.2",
+    "esbuild": "0.25.10",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.2"
   },
   "dependencies": {
     "esbuild-sass-plugin": "^3.3.1",

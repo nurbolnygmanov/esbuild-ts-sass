@@ -1,5 +1,5 @@
 import * as esbuild from "esbuild";
-import { buildConfig, projectRoot } from "./build.mjs";
+import { buildConfig, projectRoot } from "./build";
 import { resolve } from "path";
 
 const ctx = await esbuild.context(buildConfig);
